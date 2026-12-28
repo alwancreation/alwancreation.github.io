@@ -8,10 +8,10 @@
 
     function initHeader() {
         width = window.innerWidth;
-        height = 400;
+        largeHeader = document.getElementById('large-header');
+        height = largeHeader.offsetHeight;
         target = {x: 0, y: height};
 
-        largeHeader = document.getElementById('large-header');
         //largeHeader.style.height = height+'px';
 
         canvas = document.getElementById('bg-alwan-canvas');

@@ -8181,3 +8181,82 @@ nav .nav li a:hover, nav .nav li a:active, nav .nav li a:focus {
   color: #8a4a75;
   border-bottom-color: #8a4a75;
 }
+
+/* Sections de couleur */
+#bg-alwan-canvas {
+  pointer-events: none;
+}
+
+.header-page {
+  height: 260px;
+  padding-top: 60px;
+}
+
+nav .nav li.active a {
+  background-color: #3b2421;
+  color: #f0c9a0;
+}
+
+.jumbotron {
+  margin-bottom: 0;
+}
+
+.band {
+  padding: 30px 0;
+}
+
+.band-more {
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.site-col h3 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: lighter;
+  margin: 0 0 10px;
+}
+
+.band-creme {
+  background-color: #faf4ef;
+}
+
+.band-ocre-clair {
+  background-color: #fbf0d9;
+}
+
+.band-terracotta {
+  background-color: #a84a34;
+}
+
+.band-ocre {
+  background-color: #8f5c0a;
+}
+
+.band-canard {
+  background-color: #2a736d;
+}
+
+.band-prune {
+  background-color: #7d4169;
+}
+
+.band-terracotta, .band-ocre, .band-canard, .band-prune,
+.band-terracotta .site-col h2, .band-ocre .site-col h2, .band-canard .site-col h2, .band-prune .site-col h2 {
+  color: #fff;
+}
+.band-terracotta .site-col h2, .band-ocre .site-col h2, .band-canard .site-col h2, .band-prune .site-col h2,
+.band-terracotta .icons-tech, .band-ocre .icons-tech, .band-canard .icons-tech, .band-prune .icons-tech {
+  border-bottom-color: rgba(255, 255, 255, 0.4);
+}
+
+.btn-band {
+  color: #2b1a18;
+  background-color: #fff;
+  border-color: #fff;
+}
+.btn-band:hover, .btn-band:focus, .btn-band:active {
+  color: #2b1a18;
+  background-color: #f3e3d3;
+  border-color: #f3e3d3;
+}
