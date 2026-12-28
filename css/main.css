@@ -8138,3 +8138,46 @@ nav .nav li a:hover, nav .nav li a:active, nav .nav li a:focus {
 footer {
   background-color: #2C2C2C;
 }
+
+/* Palette ALWAN : terracotta #b5533c, ocre #b3740f, vert canard #2f7f79, prune #8a4a75 */
+header .slogon {
+  color: #d9a441;
+}
+
+nav .nav li a {
+  color: #c9a49c;
+}
+nav .nav li a:hover, nav .nav li a:active, nav .nav li a:focus {
+  box-shadow: 0px -5px 0px #b5533c;
+  color: #f0c9a0;
+}
+
+.jumbotron h1 {
+  color: #b5533c;
+}
+
+.btn-success {
+  background-color: #2f7f79;
+  border-color: #286d68;
+}
+.btn-success:hover, .btn-success:focus, .btn-success:active {
+  background-color: #25645f;
+  border-color: #1d504c;
+}
+
+.site-col h2 {
+  color: #b5533c;
+  border-bottom: solid 2px #b5533c;
+}
+.site-col:nth-child(4n+2) h2 {
+  color: #b3740f;
+  border-bottom-color: #b3740f;
+}
+.site-col:nth-child(4n+3) h2 {
+  color: #2f7f79;
+  border-bottom-color: #2f7f79;
+}
+.site-col:nth-child(4n+4) h2 {
+  color: #8a4a75;
+  border-bottom-color: #8a4a75;
+}
